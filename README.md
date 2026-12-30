@@ -70,3 +70,10 @@ I am open to collaborating on **HR systems**, **MIS projects**, and **e-commerce
 - **Email:** [khalifa.arajhi@gmail.com](mailto:khalifa.arajhi@gmail.com)
 - **LinkedIn:** https://www.linkedin.com/in/khalifa-alrajhi
 - **Website:** https://omanconnect.store
+
+## Development Roadmap
+
+My GitHub development plan outlines how I am building this profile and these projects step by step:
+
+- **Development plan:** https://github.com/khalifarajhi/mis-projects/blob/main/development-plan.md
+
